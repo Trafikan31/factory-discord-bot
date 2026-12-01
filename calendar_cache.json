@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T14:56:23.510741+00:00",
+  "fetched_at": "2026-12-01T16:54:40.660242+00:00",
   "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
   "events": [
     {
@@ -461,7 +461,7 @@
     {
       "title": "RCM/TIPP Economic Optimism",
       "country": "USD",
-      "date": "2026-12-01T10:10:00-05:00",
+      "date": "2026-12-01T10:02:00-05:00",
       "impact": "Low",
       "forecast": "49.3",
       "previous": "48.5"
@@ -591,7 +591,7 @@
       "country": "USD",
       "date": "2026-12-02T10:30:00-05:00",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "0.3M",
       "previous": "1.1M"
     },
     {
