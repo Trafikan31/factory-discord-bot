@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T10:27:00.292626+00:00",
+  "fetched_at": "2026-12-03T12:50:57.927272+00:00",
   "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
   "events": [
     {
@@ -689,14 +689,6 @@
       "impact": "Low",
       "forecast": "1.5%",
       "previous": "2.5%"
-    },
-    {
-      "title": "French 10-y Bond Auction",
-      "country": "EUR",
-      "date": "2026-12-03T05:18:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": ""
     },
     {
       "title": "Challenger Job Cuts y/y",
