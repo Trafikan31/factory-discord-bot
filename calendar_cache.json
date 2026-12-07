@@ -1,22 +1,22 @@
 {
-  "fetched_at": "2026-12-07T00:03:40.429103+00:00",
+  "fetched_at": "2026-12-07T01:19:00.423583+00:00",
   "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
   "events": [
     {
       "title": "ANZ Job Advertisements m/m",
       "country": "AUD",
-      "date": "2026-12-06T19:35:00-05:00",
+      "date": "2026-12-06T19:29:00-05:00",
       "impact": "Low",
       "forecast": "",
-      "previous": ""
+      "previous": "2.2%"
     },
     {
       "title": "ANZ Job Advertisements m/m",
       "country": "AUD",
-      "date": "2026-12-06T19:40:00-05:00",
+      "date": "2026-12-06T19:30:00-05:00",
       "impact": "Low",
       "forecast": "",
-      "previous": "2.2%"
+      "previous": "4.1%"
     },
     {
       "title": "Leading Indicators",
