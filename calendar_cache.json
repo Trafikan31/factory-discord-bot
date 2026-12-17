@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T09:56:32.137163+00:00",
+  "fetched_at": "2026-12-17T16:26:01.124675+00:00",
   "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
   "events": [
     {
@@ -801,14 +801,6 @@
       "impact": "Low",
       "forecast": "-0.1%",
       "previous": "0.3%"
-    },
-    {
-      "title": "NHPI m/m",
-      "country": "CAD",
-      "date": "2026-12-17T08:30:00-05:00",
-      "impact": "Low",
-      "forecast": "-0.1%",
-      "previous": "-0.2%"
     },
     {
       "title": "RMPI m/m",
